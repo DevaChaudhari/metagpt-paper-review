@@ -1,0 +1,19 @@
+# Office temp files
+~$*
+*.tmp
+
+# OS and editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Secrets and local config
+.env
+.claude/
+CLAUDE.md
